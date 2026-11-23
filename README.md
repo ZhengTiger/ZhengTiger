@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-This is Hu Zheng, a bioinformatics researcher. **I am now actively seeking a postdoctoral position, please contact me at <tiger.zheng@foxmail.com> if you’re interested.**
+This is Hu Zheng, a bioinformatics researcher.
 
 ## 👨‍🎓 About me
 
