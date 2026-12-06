@@ -4,10 +4,10 @@ This is Hu Zheng, a bioinformatics researcher.
 
 ## 👨‍🎓 About me
 
-I am a Ph.D. student at Huazhong Agricultural University (HZAU) in China. My research interests are bioinformatics data analysis and related software development. Specifically, my current research focuses on: 
+I am a Postdoctoral Scholar at University of Washington (UW). My research interests are bioinformatics data analysis and related software development. Specifically, my current research focuses on: 
 
-1. single-cell RNA sequencing (scRNAseq) and Spatial transcriptomics (ST) data. 
-2. Neurobiology, particularly mapping neural circuits through high-throughput sequencing.
+1. Single-cell RNA sequencing (scRNAseq) and Spatial transcriptomics (ST) data analysis.
+2. Neurobiology.
 3. Bioinformatics software development.
 
 ## 📫 Contact me
